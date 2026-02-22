@@ -1,0 +1,96 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+     background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),url("my.png");
+      background-size: cover;
+       
+          
+}
+
+.profile {
+    height: 75rem;
+    /* color: antiquewhite; */
+    
+    
+}
+
+.nav-bar {
+    height: 4rem;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-top: 3.8rem;
+}
+
+#create {
+    font-size: larger;
+    font-family:  'Arial Narrow', Arial, sans-serif;
+    margin-left: 5rem;
+    color: antiquewhite;
+    letter-spacing: 5px;
+}
+
+#blank {
+     font-size: larger;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    margin-right: 5rem;
+   color: antiquewhite;
+   letter-spacing: 5px;
+}
+
+.portf {
+    
+    font-size: 20rem;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 15rem;
+    letter-spacing: 2.5rem;  
+    mix-blend-mode: overlay; 
+    color: rgb(239, 206, 162 );
+    filter: brightness(130%);
+    
+    text-shadow: 
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #fff;
+        
+}
+
+#info {
+    height: 4rem;
+    /* background-color: rgb(27, 25, 22); */
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-top: 28rem;
+
+}
+.name {
+    font-size: larger;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    margin-left: 5rem;
+    color: antiquewhite;
+    letter-spacing: 5px;
+
+}
+
+#link {
+    font-size: larger;
+    font-family:'Arial Narrow', Arial, sans-serif;
+    margin-right: 5rem;
+    
+}
+
+a {
+    font-size: larger;
+    font-family: 'Arial Narrow';
+    margin-right: 5rem;
+    color: antiquewhite;
+    letter-spacing: 6px;
+    text-decoration: none;
+}
